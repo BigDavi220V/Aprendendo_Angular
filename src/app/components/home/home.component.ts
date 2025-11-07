@@ -1,0 +1,22 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-home',
+  imports: [],
+  templateUrl: './home.component.html',
+  styleUrl: './home.component.css'
+})
+export class HomeComponent {
+        // meuBooleano = false;
+        // atualizaBoleano(valor: boolean){
+        //   this.meuBooleano = valor;
+        // }
+        name = "Leo"
+        idButton = "jbsdn"
+
+        deveMostrarTitulo = false;
+
+        submit(event: any){
+          console.log(event)
+        }
+} 
